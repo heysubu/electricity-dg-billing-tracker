@@ -23,22 +23,22 @@ An Excel-based utility management system for commercial buildings to track elect
 ## 📊 Screenshots
 
 ### Dashboard - Monthly Consumption Summary
-<img width="1341" height="635" alt="Supporting Worksheet" src="./screenshots/Fig3_Dashboard_showing_monthly_electricity_.png" />
+<img width="1341" height="635" alt="Supporting Worksheet" src="https://github.com/user-attachments/assets/dc506214-6457-4b65-b887-3ccd147be725" />
 
 *Select month, office, and type (Electricity/DG) to view consumption charts and cost breakdowns*
 
 ### Detailed Billing Calculations
-<img width="1338" height="634" alt="Raw Data Worksheet" src="./screenshots/Fig1_Detailed_billing_calculations_sheet_sh.png" />
+<img width="1338" height="634" alt="Raw Data Worksheet" src="https://github.com/user-attachments/assets/85cd4b0a-b993-458c-acd4-c223e8312642" />
 
 *All offices' consumption data with Grid Utility adjustment factors and cost calculations*
 
 ### Daily Meter Readings Entry
-<img width="1337" height="628" alt="Raw Dump Worksheet" src="./screenshots/Fig2_Daily_meter_readings_entry_sheet_for_b.png" />
+<img width="1337" height="628" alt="Raw Dump Worksheet" src="https://github.com/user-attachments/assets/d2b293d7-d7c0-4a47-a579-7d570a3941d9" />
 
 *Simple entry form for daily opening and closing meter readings*
 
 ### Consumption Feedback & Notes
-<img width="1345" height="653" alt="Consu  FeedBack Worksheet" src="./screenshots/Readme_Extra_01_869ae984.png" />
+<img width="1345" height="653" alt="Consu  FeedBack Worksheet" src="https://github.com/user-attachments/assets/d886eda7-09b2-4f49-b657-cd6f9a327e01" />
 
 *Document why consumption increased or decreased each month*
 
@@ -225,8 +225,3 @@ MIT License - Free to use and modify
 **⭐ If this helps your facility management, please star this repository!**
 
 **💬 Questions? Open an issue and I'll help you get started!**
-
-<img width="1341" height="635" alt="Fig3_Dashboard_showing_monthly_electricity_" src="https://github.com/user-attachments/assets/dc506214-6457-4b65-b887-3ccd147be725" />
-<img width="1337" height="628" alt="Fig2_Daily_meter_readings_entry_sheet_for_b" src="https://github.com/user-attachments/assets/d2b293d7-d7c0-4a47-a579-7d570a3941d9" />
-<img width="1338" height="634" alt="Fig1_Detailed_billing_calculations_sheet_sh" src="https://github.com/user-attachments/assets/85cd4b0a-b993-458c-acd4-c223e8312642" />
-<img width="1345" height="653" alt="Readme_Extra_01_869ae984" src="https://github.com/user-attachments/assets/d886eda7-09b2-4f49-b657-cd6f9a327e01" />
